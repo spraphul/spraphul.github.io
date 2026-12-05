@@ -56,21 +56,22 @@
   },
   {
     "id": "2510.17614",
-    "date": "2025-10-20",
-    "short": "OG-Rank",
-    "title": "OG-Rank: Learning to Rank Fast and Slow with Uncertainty and Reward-Trend Guided Adaptive Exploration",
-    "authors": "Praphul Singh, Corey Barrett, Sumana Srivasta, Irfan Bulu, Amitabh Saikia, Sri Gadde, Krishnaram Kenthapadi",
+    "date": "2026-12-02",
+    "short": "One Score, Two Speeds: Selective Generation for Clinical Order Entry",
+    "title": "One Score, Two Speeds: Selective Generation for Clinical Order Entry",
+    "authors": "Praphul Singh, Akshat Agarwal, Sri Gadde, Krishnaram Kenthapadi",
     "topics": [
       "retrieval",
       "models"
     ],
     "label": "Adaptive inference",
-    "venue": "Preprint",
-    "summary": "A fast scoring path with selective generation for ambiguous cases, allocating inference effort where it can help ranking.",
+    "venue": "EACL 2027 · Industry Track",
+    "summary": "Reusing one model’s candidate scores to decide when clinical order ranking needs generation, improving agreement with signed orders while reducing latency.",
     "figure": 1,
-    "figure_alt": "Uncertainty and reward-trend guided training curriculum",
-    "figure_width": 1828,
-    "figure_height": 640
+    "figure_alt": "Shared-model candidate scoring, entropy routing, selective ranking generation, and validated fallback for clinical order entry",
+    "figure_width": 1804,
+    "figure_height": 552,
+    "abstract": "Clinical order catalogs contain closely related entries that differ in dose, route, or imaging protocol. One adapted model first scores the candidates, then uses uncertainty in those scores to decide whether to generate a complete ranking. On 214 retrospective cases, selective generation raises top-rank agreement with clinician-signed orders from 44.9% to 56.1%, while reducing mean reranking latency from 5.0 to 2.7 seconds compared with always generating. The evaluation measures historical-order agreement among supplied candidates."
   },
   {
     "id": "2510.14169",

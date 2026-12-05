@@ -49,19 +49,19 @@
   },
   {
     "id": "2510.17614",
-    "source": "https://arxiv.org/pdf/2510.17614",
-    "page": 4,
+    "source": "https://arxiv.org/pdf/2510.17614v2",
+    "page": 1,
     "figure": 1,
     "bounds_pt": [
-      69,
-      68,
-      526,
-      228
+      73,
+      602,
+      524,
+      740
     ],
-    "alt": "Uncertainty and reward-trend guided training curriculum",
-    "pdf_sha256": "bb975ed387eeab619ffb4fcbb3a687b7d90ab3ceb1a904829943e24953b3f12d",
-    "width": 1828,
-    "height": 640
+    "alt": "Shared-model candidate scoring, entropy routing, selective ranking generation, and validated fallback for clinical order entry",
+    "pdf_sha256": "509e4ef56ccb0ac9fe5c70c0d6eb3752f1817c794f5395bbc9da04ffd9dc6d57",
+    "width": 1804,
+    "height": 552
   },
   {
     "id": "2510.14169",

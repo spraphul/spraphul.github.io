@@ -12,7 +12,7 @@ regions = {
  '2610.14643': (2, 1, [70, 87, 542, 296], 'Factorized speech privacy architecture'),
  '2609.09458': (2, 1, [91, 69, 507, 278], 'Query-conditioned procedural conformance pipeline'),
  '2608.20768': (2, 1, [106, 69, 496, 242], 'Paired model checkpoint and weight-delta audit'),
- '2510.17614': (4, 1, [69, 68, 526, 228], 'Uncertainty and reward-trend guided training curriculum'),
+ '2510.17614': (1, 1, [73, 602, 524, 740], 'Shared-model candidate scoring, entropy routing, selective ranking generation, and validated fallback for clinical order entry'),
  '2510.14169': (3, 1, [53, 79, 287, 229], 'Training record construction for clinical order retrieval'),
  '2510.02338': (3, 1, [105, 75, 508, 203], 'Claim extraction and reinforcement learning pipeline'),
  '2505.18380': (2, 1, [91, 70, 496, 257], 'RedactOR multimodal de-identification architecture'),
@@ -24,7 +24,7 @@ for pid, (number, fig, bounds, alt) in regions.items():
     doc = fitz.open(path)
     pix = doc[number-1].get_pixmap(matrix=fitz.Matrix(4,4), clip=fitz.Rect(bounds), alpha=False)
     pix.save(out / (pid + '.png'))
-    manifest.append(dict(id=pid,source='https://arxiv.org/pdf/'+pid,page=number,figure=fig,bounds_pt=bounds,alt=alt,pdf_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),width=pix.width,height=pix.height))
+    manifest.append(dict(id=pid,source='https://arxiv.org/pdf/'+pid+('v2' if pid == '2510.17614' else ''),page=number,figure=fig,bounds_pt=bounds,alt=alt,pdf_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),width=pix.width,height=pix.height))
 (root / 'figure_sources.json').write_text(json.dumps(manifest, indent=2)+'\n')
 papers = json.loads((root / 'publications.json').read_text())
 for p in papers:
@@ -34,6 +34,5 @@ for p in papers:
     if p['id']=='2608.20768':
         p['venue']='Findings of EMNLP 2026'
         p['publication_url']='https://aclanthology.org/2026.findings-emnlp.1200/'
-    if p['id']=='2510.17614': p['authors']='Praphul Singh, Corey Barrett, Sumana Srivasta, Irfan Bulu, Amitabh Saikia, Sri Gadde, Krishnaram Kenthapadi'
 (root / 'publications.json').write_text(json.dumps(papers, indent=2, ensure_ascii=False)+'\n')
 print('Exported 8 original figures with PDF provenance.')
