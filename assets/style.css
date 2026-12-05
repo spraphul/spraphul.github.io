@@ -27,7 +27,9 @@ strong { font-weight:700; }
 .nav-toggle span { display:block; height:2px; background:white; margin:4px 0; }
 .site-shell { width:calc(100% - 30px); max-width:900px; margin:0 auto; padding:48px 0 80px; }
 .profile-heading { text-align:center; margin-bottom:32px; }
-.portrait { display:block; width:104px; height:104px; border-radius:50%; object-fit:cover; margin:0 auto 18px; }
+/* Original-photo crop: [500,670,1140,1310] from a 1600×1560 image. */
+.portrait-wrap { position:relative; width:104px; height:104px; border-radius:50%; overflow:hidden; margin:0 auto 18px; }
+.portrait { position:absolute; display:block; width:250%; height:auto; max-width:none; left:-78.125%; top:-104.6875%; }
 .portrait-wrap figcaption { display:none; }
 h1 { font-size:28px; line-height:1.4; margin:0 0 8px; }
 .role { font-size:15px; margin:0; }
