@@ -19,6 +19,7 @@ strong { font-weight:700; }
 .sr-only { position:absolute; width:1px; height:1px; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; }
 .site-header { position:sticky; top:0; z-index:20; background:#000; color:white; }
 .header-inner { max-width:1140px; min-height:60px; padding:0 15px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+.research-header { justify-content:flex-end; }
 .wordmark { font:30px/1.2 Georgia,'Times New Roman',serif; color:white; white-space:nowrap; }
 .wordmark:hover { color:white; text-decoration:none; }
 .site-navigation { display:flex; align-items:center; gap:30px; }
@@ -37,7 +38,9 @@ h1 { font-size:28px; line-height:1.4; margin:0 0 8px; }
 .research-lead { font-size:22px; line-height:1.5; color:var(--ink); margin-bottom:18px; }
 .research-lead strong { font-weight:400; }
 .personal-note,.education-note { font-size:15px; }
-.social-links { display:flex; flex-wrap:wrap; gap:10px 22px; margin-top:24px; font-size:15px; }
+.social-links { display:flex; flex-wrap:wrap; justify-content:center; gap:10px 22px; margin-top:18px; font-size:15px; }
+.social-links a { color:#0078ad; font-weight:700; }
+.social-links a:hover { color:#005b84; }
 .section { margin-top:48px; }
 .section h2 { font-size:24.5px; line-height:1.25; margin:0 0 22px; }
 .title-row { display:flex; align-items:baseline; justify-content:space-between; gap:16px; }
