@@ -15,7 +15,7 @@ Static HTML, CSS, and JavaScript, hosted with GitHub Pages. The blog is availabl
 
 Fonts are self-hosted under `assets/fonts/` with their SIL Open Font Licenses. Publication figure source metadata is recorded in `figure_sources.json`. The figure export scripts require PyMuPDF; the page builder uses the Python standard library.
 
-The site shares its warm background, black navigation, Lato typography, and restrained link colors with the blog. It supports topic filters, figure enlargement, an expandable research overview, and responsive navigation. Publication figures remain unchanged.
+The site shares its warm background, black navigation, Lato typography, and restrained link colors with the blog. It supports topic filters, figure enlargement, and responsive navigation. Publication figures remain unchanged.
 
 ## Analytics
 

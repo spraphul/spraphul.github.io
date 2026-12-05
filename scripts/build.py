@@ -26,15 +26,5 @@ for p in sorted(papers, key=lambda p: p['date'], reverse=True):
     groups.setdefault(year, []).append(item)
 timeline = ''.join(f'<div class="year-group"><h3 class="year">{year}</h3><div class="year-papers">{"".join(items)}</div></div>' for year, items in groups.items())
 template = (root / 'home.template.html').read_text()
-highlights = []
-for paper_id, question in [('2609.09458', 'Did the agent follow the procedure?'), ('2608.20768', 'What changes when a model specializes?'), ('2610.14643', 'Can speech stay useful while protecting privacy?')]:
-    p = next(p for p in papers if p['id'] == paper_id)
-    url = p.get('publication_url', 'https://arxiv.org/abs/' + p['id'])
-    highlights.append(f'''<article class="highlight">
-      <p class="highlight-topic">{escape(p['label'])}</p>
-      <h3>{escape(question)}</h3>
-      <p class="highlight-summary">{escape(p['summary'])}</p>
-      <a class="highlight-link" href="#paper-{p['id'].replace('.', '-')}">{escape(p['short'])} ↓</a><p class="highlight-venue">{escape(p['venue'])}</p>
-    </article>''')
-(root / 'index.html').write_text(template.replace('<!-- PUBLICATIONS -->', timeline).replace('<!-- HIGHLIGHTS -->', ''.join(highlights)))
+(root / 'index.html').write_text(template.replace('<!-- PUBLICATIONS -->', timeline))
 print(f'Built index.html with {len(papers)} publications across {len(groups)} years.')
