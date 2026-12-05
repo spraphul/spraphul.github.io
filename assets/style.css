@@ -1,5 +1,5 @@
 /* Shared visual language with the Learn & Share blog. */
-:root { --bg:#f9f8f4; --ink:#2c3e50; --body:#5e5e5e; --muted:#767676; --accent:#000000; --line:#deddd8; --soft:#efeee9; --sans:'Lato',Arial,sans-serif; --mono:'Lato',Arial,sans-serif; color-scheme:light; }
+:root { --bg:#f9f8f4; --ink:#000000; --body:#000000; --muted:#000000; --accent:#000000; --line:#deddd8; --soft:#efeee9; --sans:'Lato',Arial,sans-serif; --mono:'Lato',Arial,sans-serif; color-scheme:light; }
 * { box-sizing:border-box; }
 html { scroll-padding-top:84px; }
 body { margin:0; color:var(--body); background:var(--bg); font:16px/1.5 var(--sans); -webkit-font-smoothing:antialiased; }
