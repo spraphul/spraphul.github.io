@@ -69,7 +69,7 @@
       track('navigation_click', { link_text: link.textContent.trim().slice(0, 100), link_target: href.startsWith('#') ? href : cleanUrl(link.href) });
     }
   });
-  document.querySelectorAll('details').forEach(details => details.addEventListener('toggle', () => {
+  document.querySelectorAll('.paper details').forEach(details => details.addEventListener('toggle', () => {
     if (details.open) track('summary_open', { paper_title: details.closest('.paper')?.querySelector('h4')?.textContent.trim() });
   }));
 })();

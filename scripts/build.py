@@ -33,7 +33,6 @@ for paper_id, question in [('2609.09458', 'Did the agent follow the procedure?')
     highlights.append(f'''<article class="highlight">
       <p class="highlight-topic">{escape(p['label'])}</p>
       <h3>{escape(question)}</h3>
-      <button class="figure-trigger" type="button" aria-label="Enlarge highlight figure for {escape(p['short'])}" data-figure="assets/figures/{p['id']}.png" data-alt="{escape(p['figure_alt'])}" data-title="{escape(p['title'])}" data-paper="{url}"><img src="assets/figures/{p['id']}.png" alt="{escape(p['figure_alt'])}" width="{p['figure_width']}" height="{p['figure_height']}" loading="lazy"><span>Explore figure ↗</span></button>
       <p class="highlight-summary">{escape(p['summary'])}</p>
       <a class="highlight-link" href="#paper-{p['id'].replace('.', '-')}">{escape(p['short'])} ↓</a><p class="highlight-venue">{escape(p['venue'])}</p>
     </article>''')
